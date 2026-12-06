@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CommanderX16Expansion")(type "KiCad")(uri "/home/xsql/Projects/NES/CARTRIDGE_DIY/symbols/CommanderX16Expansion.kicad_sym")(options "")(descr ""))
+)
